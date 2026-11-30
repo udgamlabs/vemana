@@ -1,8 +1,10 @@
 ![Vemana · Udgam Labs](./assets/banner.png)
 
-**UDGAM LABS** · Language model · 278M parameters, Telugu, base
-
 # Vemana
+
+A 278M-parameter Telugu base language model.
+
+[Model page](https://udgamlabs.com/models/vemana) · [Hugging Face](https://huggingface.co/udgamlabs/Vemana-Base) · [Try it](https://udgamlabs.com/models/vemana#try) · [Hugging Face Space](https://huggingface.co/spaces/udgamlabs/Vemana) · [Every checkpoint](https://huggingface.co/udgamlabs/Vemana-Checkpoints) · [Technical report](https://udgamlabs.com/research/vemana) · [Trained live](https://udgamlabs.com/live/vemana)
 
 Vemana by Udgam Labs is a 278M-parameter Telugu base language model, trained from scratch on 5.1 billion tokens of
 public Telugu web text with its own 32,000-token Telugu tokenizer. On 416 Telugu Wikipedia pages created in September
@@ -11,8 +13,6 @@ best open base model under 1 billion parameters that we tested (lower is better;
 model; measured by Udgam Labs on 27 October 2026). It continues Telugu text; it does not follow instructions. It runs on
 a laptop-class CPU. It is meant as a base for research and for building Telugu tools. This repository holds the code to
 rebuild the test and score any model on it, and the release-gate results; the weights are on Hugging Face.
-
-[Model card](https://huggingface.co/udgamlabs/Vemana-Base) · [Try it](https://huggingface.co/spaces/udgamlabs/Vemana) · [Every checkpoint](https://huggingface.co/udgamlabs/Vemana-Checkpoints) · [Technical report](https://udgamlabs.com/research/vemana) · [udgamlabs.com/models/vemana](https://udgamlabs.com/models/vemana) · [Trained live](https://udgamlabs.com/live/vemana)
 
 ## Get started
 
@@ -230,4 +230,10 @@ are Telugu Wikipedia text under CC BY-SA 4.0; each row carries its page's attrib
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
